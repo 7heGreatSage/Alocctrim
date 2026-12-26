@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.alloctrim.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "dev.alloctrim.mixin.AllocTrimMixinPlugin",
+  "mixins": [
+    "ai.GoalSelectorMixin",
+    "ai.LookControlMixin",
+    "ai.NearestAttackableTargetGoalMixin",
+    "ai.PathNavigationMixin",
+    "collision.BlockCollisionsMixin",
+    "collision.EntityCollisionMixin",
+    "collision.ShapesMixin",
+    "physics.EntityPushMixin",
+    "physics.LivingEntityPhysicsMixin",
+    "redstone.CollectingNeighborUpdaterMixin",
+    "redstone.DefaultRedstoneWireEvaluatorMixin",
+    "redstone.RedStoneWireBlockMixin",
+    "tick.MobTickMixin",
+    "tick.ServerLevelEntityTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

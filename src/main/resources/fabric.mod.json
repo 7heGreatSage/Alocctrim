@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "alloctrim",
+  "version": "${version}",
+  "name": "AllocTrim",
+  "description": "Mixin-heavy Fabric performance mod that eliminates temporary allocations in entity AI, block collision checks, and redstone/physics loops while culling distant mob ticks.",
+  "authors": [
+    "AllocTrim"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.alloctrim.AllocTrimMod"
+    ]
+  },
+  "mixins": [
+    "alloctrim.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "breaks": {}
+}
